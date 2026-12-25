@@ -49,7 +49,7 @@ Everything is stored in your browser, so there is no account and no setup.
 Prerequisite: Node.js 18 or newer.
 
 ```bash
-git clone https://github.com/<your-username>/study-buddy.git
+git clone https://github.com/gitaacahyaaa//study-buddy.git
 cd study-buddy
 npm install
 npm run dev
